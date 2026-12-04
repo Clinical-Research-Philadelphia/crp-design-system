@@ -310,7 +310,7 @@ cover(3)
 slide_stats("Recruitment", "215 provider partnerships put patients in front of us before recruitment starts.", None,
   [("215", "referring practices and 903 named providers across PA and NJ"),
    ("1.5M", "patients in those provider panels"),
-   ("37k", "patients in our own database, re-screened against every protocol")],
+   ("28k+", "unique patients in our own database, re-screened against every protocol")],
   "Referring physicians send us diagnosed patients directly, and the network does not reset when a study closes — so the second protocol in an area enrolls faster than the first.", size=44)
 slide_stats("Diversity in enrollment",
   "One in three participants is Black or African American, without a separate diversity spend.",
